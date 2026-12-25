@@ -24,13 +24,14 @@ const API_CONFIGS = {
     'brebeuf-pro': {
         url: 'https://api.mistral.ai/v1/chat/completions',
         key: process.env.MISTRAL_KEY,
-        model: 'ministral-14b-2512'
+        model: 'ministral-8b-2512'
+        // was previously 'ministral-14b-2512'
     },
 
-    'brebeuf-mini': {
-        url: 'https://api.groq.com/openai/v1/chat/completions',
-        key: process.env.GROQ_KEY,
-        model: 'openai/gpt-oss-20b'
+    'brebeuf-lite': {
+        url: 'https://api.mistral.ai/v1/chat/completions',
+        key: process.env.MISTRAL_KEY,
+        model: 'ministral-14b-2512'
     }
 
     
