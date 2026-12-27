@@ -24,8 +24,10 @@ const API_CONFIGS = {
     'brebeuf-pro': {
         url: 'https://api.mistral.ai/v1/chat/completions',
         key: process.env.MISTRAL_KEY,
-        model: 'ministral-8b-2512'
+        model: 'voxtral-small-latest'
         // was previously 'ministral-14b-2512'
+        // voxtral has better rate limit and when not given an audio input, effectively resembles mistral-small-latest
+        // ministral appears to be more hyped up than voxtral
     },
 
     'brebeuf-lite': {
